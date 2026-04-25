@@ -62,10 +62,10 @@ const Page = ({ children }: Props) => {
     >
       {historyEnabled && !sidebarHidden ? (
         <>
-          <LeftSidebar />
           <SidebarInset className="max-h-svh min-w-0">
             {mainContent}
           </SidebarInset>
+          <LeftSidebar />
         </>
       ) : (
         <div className="h-screen w-screen flex">{mainContent}</div>

@@ -12,7 +12,7 @@ export default function LeftSidebar({
 }: React.ComponentProps<typeof Sidebar>) {
   const navigate = useNavigate();
   return (
-    <Sidebar {...props} className="border-none">
+    <Sidebar {...props} side="right" className="border-none">
       <SidebarHeader className="py-3">
         <div className="flex items-center justify-between">
           <SidebarTrigger />

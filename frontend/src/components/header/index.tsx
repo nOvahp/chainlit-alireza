@@ -62,11 +62,6 @@ const Header = memo(() => {
       <div className="flex items-center">
         {historyEnabled && !sidebarHidden ? (
           !sidebarOpen ? (
-            <SidebarTrigger />
-          ) : null
-        ) : null}
-        {historyEnabled && !sidebarHidden ? (
-          !sidebarOpen ? (
             <NewChatButton navigate={navigate} />
           ) : null
         ) : (
@@ -90,6 +85,9 @@ const Header = memo(() => {
 
       <div />
       <div className="flex items-center gap-1">
+        {historyEnabled && !sidebarHidden && !sidebarOpen ? (
+          <SidebarTrigger />
+        ) : null}
         <ShareButton />
         <ReadmeButton />
         <ApiKeys />
