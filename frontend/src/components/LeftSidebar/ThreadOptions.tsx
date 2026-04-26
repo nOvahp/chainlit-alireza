@@ -43,7 +43,7 @@ export default function ThreadOptions({
           <Ellipsis />
         </div>
       </DropdownMenuTrigger>
-      <DropdownMenuContent className="w-20" align="start" forceMount>
+      <DropdownMenuContent className="w-20" align="end" forceMount>
         <DropdownMenuItem
           id="rename-thread"
           onClick={(e) => {
@@ -51,8 +51,8 @@ export default function ThreadOptions({
             onRename();
           }}
         >
+          <Pencil className="mr-auto" />
           <Translator path="threadHistory.thread.menu.rename" />
-          <Pencil className="ml-auto" />
         </DropdownMenuItem>
         {onShare && (
           <DropdownMenuItem
@@ -62,8 +62,8 @@ export default function ThreadOptions({
               onShare();
             }}
           >
+            <Share2 className="mr-auto" />
             <Translator path="threadHistory.thread.menu.share" />
-            <Share2 className="ml-auto" />
           </DropdownMenuItem>
         )}
         <DropdownMenuItem
@@ -74,8 +74,8 @@ export default function ThreadOptions({
           }}
           className="text-red-500 focus:text-red-500"
         >
+          <Trash2 className="mr-auto" />
           <Translator path="threadHistory.thread.menu.delete" />
-          <Trash2 className="ml-auto" />
         </DropdownMenuItem>
       </DropdownMenuContent>
     </DropdownMenu>

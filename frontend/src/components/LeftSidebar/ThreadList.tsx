@@ -414,7 +414,7 @@ export function ThreadList({
                                 </span>
                                 <div
                                   className={cn(
-                                    'absolute w-10 bottom-0 top-0 right-0 bg-gradient-to-l from-[hsl(var(--sidebar-background))] to-transparent'
+                                    'absolute w-10 bottom-0 top-0 left-0 bg-gradient-to-r from-[hsl(var(--sidebar-background))] to-transparent'
                                   )}
                                 />
                                 <ThreadOptions
@@ -431,7 +431,7 @@ export function ThreadList({
                                       : undefined
                                   }
                                   className={cn(
-                                    'absolute z-20 bottom-0 top-0 right-0 bg-sidebar-accent hover:bg-sidebar-accent hover:text-primary flex opacity-0 group-hover/thread:opacity-100',
+                                    'absolute z-20 bottom-0 top-0 left-0 bg-sidebar-accent hover:bg-sidebar-accent hover:text-primary flex opacity-0 group-hover/thread:opacity-100',
                                     isSelected &&
                                       'bg-sidebar-accent opacity-100'
                                   )}
@@ -439,7 +439,7 @@ export function ThreadList({
                               </SidebarMenuButton>
                             </Link>
                           </TooltipTrigger>
-                          <TooltipContent side="right" align="center">
+                          <TooltipContent side="left" align="center">
                             <p>{thread.name}</p>
                           </TooltipContent>
                         </Tooltip>

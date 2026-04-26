@@ -59,35 +59,7 @@ const Header = memo(() => {
       className="p-3 flex h-[60px] items-center justify-between gap-2 relative"
       id="header"
     >
-      <div className="flex items-center">
-        {historyEnabled && !sidebarHidden ? (
-          !sidebarOpen ? (
-            <NewChatButton navigate={navigate} />
-          ) : null
-        ) : (
-          <NewChatButton navigate={navigate} />
-        )}
-
-        <ChatProfiles navigate={navigate} />
-      </div>
-
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
-        {audioConnection === 'on' ? (
-          <AudioPresence
-            type="server"
-            height={35}
-            width={70}
-            barCount={4}
-            barSpacing={2}
-          />
-        ) : null}
-      </div>
-
-      <div />
       <div className="flex items-center gap-1">
-        {historyEnabled && !sidebarHidden && !sidebarOpen ? (
-          <SidebarTrigger />
-        ) : null}
         <ShareButton />
         <ReadmeButton />
         <ApiKeys />
@@ -122,6 +94,34 @@ const Header = memo(() => {
         )}
         <ThemeToggle />
         <UserNav />
+      </div>
+
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
+        {audioConnection === 'on' ? (
+          <AudioPresence
+            type="server"
+            height={35}
+            width={70}
+            barCount={4}
+            barSpacing={2}
+          />
+        ) : null}
+      </div>
+
+      <div />
+      <div className="flex items-center gap-1">
+        {historyEnabled && !sidebarHidden ? (
+          !sidebarOpen ? (
+            <NewChatButton navigate={navigate} />
+          ) : null
+        ) : (
+          <NewChatButton navigate={navigate} />
+        )}
+
+        <ChatProfiles navigate={navigate} />
+        {historyEnabled && !sidebarHidden && !sidebarOpen ? (
+          <SidebarTrigger />
+        ) : null}
       </div>
     </div>
   );

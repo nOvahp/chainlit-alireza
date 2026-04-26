@@ -15,11 +15,11 @@ export default function LeftSidebar({
     <Sidebar {...props} side="right" className="border-none">
       <SidebarHeader className="py-3">
         <div className="flex items-center justify-between">
-          <SidebarTrigger />
           <div className="flex items-center">
             <SearchChats />
             <NewChatButton navigate={navigate} />
           </div>
+          <SidebarTrigger />
         </div>
       </SidebarHeader>
       <ThreadHistory />
